@@ -32,12 +32,13 @@
       border-radius: 26px; box-shadow: 0 24px 70px rgba(0,0,0,.38);
       text-align: center;
     }
-    /* --- اصلاح لوگو --- */
+    
+    /* --- لوگوی زرین --- */
     .logo {
       width: 150px; height: 150px; margin: 0 auto 20px;
       display: grid; place-items: center; border-radius: 50%;
       overflow: hidden;
-      border: 2px solid var(--gold); /* حاشیه طلایی دور لوگو */
+      border: 2px solid var(--gold);
       box-shadow: 0 8px 30px rgba(230,184,74,.4);
       background: #000;
     }
@@ -46,7 +47,7 @@
     h1 { margin: 0; font-size: 23px; }
     .subtitle { margin: 9px 0 24px; color: var(--muted); font-size: 13px; line-height: 1.9; }
 
-    /* --- اصلاح دکمه‌های شبکه‌های اجتماعی --- */
+    /* --- آیکون‌های شبکه‌های اجتماعی --- */
     .social-icons {
       display: flex; justify-content: center; gap: 20px; margin-bottom: 25px;
     }
@@ -65,8 +66,8 @@
     .social-icon:hover .icon-box {
       background: rgba(230,184,74,.15); border-color: var(--gold);
     }
-    .icon-box img { width: 32px; height: 32px; }
-    .icon-label { font-size: 11px; color: var(--muted); }
+    .icon-box img.svg-icon { width: 32px; height: 32px; filter: invert(1); }
+    .icon-box img.color-icon { width: 32px; height: 32px; }
     
     /* --- دکمه‌های تماس --- */
     .phones { margin-top: 11px; padding-top: 16px; border-top: 1px solid var(--line); }
@@ -82,32 +83,13 @@
     .link:hover { transform: translateY(-2px); border-color: rgba(230,184,74,.65); background: rgba(230,184,74,.08); }
     .phone { direction: ltr; font-size: 15px; font-weight: 700; letter-spacing: .3px; }
 
-    /* --- بخش QR Code --- */
-    .qr-section {
-      margin-top: 25px; padding-top: 20px; border-top: 1px dashed var(--line);
-    }
-    .qr-title { margin: 0 0 12px; font-size: 13px; color: var(--muted); }
-    #qrcode {
-      width: 160px; height: 160px; margin: 0 auto 12px;
-      background: #fff; padding: 8px; border-radius: 10px;
-      display: flex; justify-content: center; align-items: center;
-    }
-    #qrcode img { width: 100% !important; height: 100% !important; }
-    .qr-download {
-      background: var(--gold); color: #111; padding: 8px 18px;
-      border-radius: 8px; text-decoration: none; font-size: 13px;
-      font-weight: bold; display: inline-block; border: none;
-      cursor: pointer; transition: background .2s;
-    }
-    .qr-download:hover { background: #f8d978; }
-
     footer { margin-top: 22px; color: #7f8ba1; font-size: 11px; }
     @media (max-width: 360px) { .card { padding: 25px 17px 20px; } h1 { font-size: 21px; } .social-icons { gap: 12px; } }
   </style>
 </head>
 <body>
   <main class="card">
-    <!-- 1. لوگوی سه‌بعدی -->
+    <!-- لوگوی زرین -->
     <div class="logo" aria-label="نشان زرین">
       <img src="logo.png" alt="لوگوی زرین">
     </div>
@@ -115,71 +97,36 @@
     <h1>خدمات پرینت سه‌بعدی زرین</h1>
     <p class="subtitle">برای سفارش، مشاوره و دریافت اطلاعات بیشتر از راه‌های زیر با ما در ارتباط باشید.</p>
 
-    <!-- 2. آیکون‌های شبکه‌های اجتماعی بدون نوشته فارسی -->
+    <!-- شبکه‌های اجتماعی -->
     <nav class="social-icons" aria-label="شبکه‌های اجتماعی">
       <!-- اینستاگرام -->
       <a class="social-icon" href="https://www.instagram.com/zarin3dprint/" target="_blank" rel="noopener noreferrer">
         <div class="icon-box">
-          <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/instagram.svg" alt="Instagram" style="filter: invert(1);">
+          <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/instagram.svg" alt="Instagram" class="svg-icon">
         </div>
       </a>
       <!-- تلگرام -->
       <a class="social-icon" href="https://t.me/zarin3dprint" target="_blank" rel="noopener noreferrer">
         <div class="icon-box">
-          <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/telegram.svg" alt="Telegram" style="filter: invert(1);">
+          <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/telegram.svg" alt="Telegram" class="svg-icon">
         </div>
       </a>
-      <!-- روبیکا (با استفاده از لوگوی سایت خودتان) -->
+      <!-- روبیکا -->
       <a class="social-icon" href="https://rubika.ir/zarin3dprint" target="_blank" rel="noopener noreferrer">
         <div class="icon-box">
-          <!-- 🟡 اگر لوگوی روبیکا رو دارید، لینک عکسش رو اینجا بذارید. یا از این آیکون موقت استفاده کنید -->
-          <span style="font-size: 24px; color: var(--gold);">🟡</span>
+          <img src="rubika.png" alt="Rubika" class="color-icon">
         </div>
       </a>
     </nav>
 
-    <!-- 3. دکمه‌های تماس -->
+    <!-- دکمه‌های تماس -->
     <section class="phones" aria-label="شماره‌های تماس">
       <p class="phones-title">تماس مستقیم</p>
       <a class="link phone" href="tel:09193363327">09193363327</a>
       <a class="link phone" href="tel:09352125490">09352125490</a>
     </section>
 
-    <!-- 4. بخش QR Code (جدید و اصلاح‌شده) -->
-    <section class="qr-section">
-      <p class="qr-title">اسکن کنید تا به ما متصل شوید</p>
-      <div id="qrcode"></div>
-      <button class="qr-download" onclick="downloadQR()">دانلود کد QR</button>
-    </section>
-
     <footer>زرین | طراحی و ساخت با پرینت سه‌بعدی</footer>
   </main>
-
-  <!-- اسکریپت ساخت QR -->
-  <script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.3/build/qrcode.min.js"></script>
-  <script>
-    // آدرس سایت یا لینک دلخواه برای قرار گرفتن در QR
-    const qrText = "https://sia1990x.github.io/zarin3dprint/"; 
-
-    // ساخت کد QR
-    QRCode.toCanvas(document.getElementById('qrcode'), qrText, {
-      width: 160,
-      margin: 1,
-      color: { dark: '#0b1020', light: '#ffffff' }
-    }, function (error) {
-      if (error) console.error(error);
-    });
-
-    // دانلود QR به صورت PNG
-    function downloadQR() {
-      const canvas = document.querySelector('#qrcode canvas');
-      if (canvas) {
-        const link = document.createElement('a');
-        link.download = 'zarin-qr.png';
-        link.href = canvas.toDataURL('image/png');
-        link.click();
-      }
-    }
-  </script>
 </body>
 </html>
