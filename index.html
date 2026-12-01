@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <meta name="description" content="راه‌های ارتباط با خدمات پرینت سه‌بعدی زرین">
+  <title>ارتباط با زرین | خدمات پرینت سه‌بعدی</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --panel: #151d31;
+      --text: #f8fafc;
+      --muted: #aab5c8;
+      --gold: #e6b84a;
+      --gold-dark: #bd8b20;
+      --line: rgba(255,255,255,.10);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; padding: 28px 16px;
+      display: grid; place-items: center;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 50% 0%, rgba(230,184,74,.16), transparent 34rem),
+        linear-gradient(160deg, #0b1020, #10182b 60%, #090e1b);
+      font-family: Tahoma, Arial, sans-serif;
+    }
+    .card {
+      width: min(100%, 440px); padding: 30px 24px 24px;
+      background: rgba(21,29,49,.94); border: 1px solid var(--line);
+      border-radius: 26px; box-shadow: 0 24px 70px rgba(0,0,0,.38);
+      text-align: center;
+    }
+    .logo {
+      width: 82px; height: 82px; margin: 0 auto 16px;
+      display: grid; place-items: center; border-radius: 24px;
+      color: #171717; background: linear-gradient(145deg, #f8d978, #c18b22);
+      font-size: 30px; font-weight: 900; letter-spacing: -2px;
+      box-shadow: 0 8px 26px rgba(230,184,74,.22);
+    }
+    h1 { margin: 0; font-size: 23px; }
+    .subtitle { margin: 9px 0 24px; color: var(--muted); font-size: 13px; line-height: 1.9; }
+    .links { display: grid; gap: 11px; }
+    .link {
+      min-height: 58px; padding: 0 17px; display: flex; align-items: center;
+      justify-content: space-between; gap: 12px; text-decoration: none;
+      color: var(--text); background: rgba(255,255,255,.045);
+      border: 1px solid var(--line); border-radius: 15px;
+      transition: transform .18s ease, border-color .18s ease, background .18s ease;
+    }
+    .link:hover { transform: translateY(-2px); border-color: rgba(230,184,74,.65); background: rgba(230,184,74,.08); }
+    .link .label { font-weight: 700; font-size: 14px; }
+    .link .detail { color: var(--muted); font-size: 12px; direction: ltr; }
+    .link .arrow { color: var(--gold); font-size: 20px; }
+    .phones { margin-top: 11px; padding-top: 16px; border-top: 1px solid var(--line); }
+    .phones-title { margin: 0 0 11px; color: var(--muted); font-size: 12px; }
+    .phone { direction: ltr; justify-content: center; font-size: 15px; font-weight: 700; letter-spacing: .3px; }
+    footer { margin-top: 22px; color: #7f8ba1; font-size: 11px; }
+    @media (max-width: 360px) { .card { padding: 25px 17px 20px; } h1 { font-size: 21px; } }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <!-- اگر لوگوی اصلی را دارید، می‌توان این بخش را با تصویر لوگو جایگزین کرد. -->
+    <div class="logo" aria-label="نشان زرین">زرین</div>
+    <h1>خدمات پرینت سه‌بعدی زرین</h1>
+    <p class="subtitle">برای سفارش، مشاوره و دریافت اطلاعات بیشتر از راه‌های زیر با ما در ارتباط باشید.</p>
+
+    <nav class="links" aria-label="شبکه‌های اجتماعی">
+      <a class="link" href="https://www.instagram.com/zarin3dprint/" target="_blank" rel="noopener noreferrer">
+        <span class="label">اینستاگرام</span><span class="detail">@zarin3dprint</span><span class="arrow">←</span>
+      </a>
+      <a class="link" href="https://t.me/zarin3dprint" target="_blank" rel="noopener noreferrer">
+        <span class="label">تلگرام</span><span class="detail">@zarin3dprint</span><span class="arrow">←</span>
+      </a>
+      <a class="link" href="https://rubika.ir/zarin3dprint" target="_blank" rel="noopener noreferrer">
+        <span class="label">روبیکا</span><span class="detail">@zarin3dprint</span><span class="arrow">←</span>
+      </a>
+    </nav>
+
+    <section class="phones" aria-label="شماره‌های تماس">
+      <p class="phones-title">تماس مستقیم</p>
+      <div class="links">
+        <a class="link phone" href="tel:09193363327">09193363327</a>
+        <a class="link phone" href="tel:09352125490">09352125490</a>
+      </div>
+    </section>
+    <footer>زرین | طراحی و ساخت با پرینت سه‌بعدی</footer>
+  </main>
+</body>
+</html>
